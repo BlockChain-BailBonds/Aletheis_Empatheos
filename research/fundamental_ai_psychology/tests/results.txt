@@ -1,0 +1,15 @@
+test_aggregate (test_scorer.TestFAP.test_aggregate) ... ok
+test_battery (test_scorer.TestFAP.test_battery) ... ok
+test_boundaries (test_scorer.TestFAP.test_boundaries) ... ok
+test_counts (test_scorer.TestFAP.test_counts) ... ok
+test_empty (test_scorer.TestFAP.test_empty) ... ok
+test_lex (test_scorer.TestFAP.test_lex) ... ok
+test_negation_raw (test_scorer.TestFAP.test_negation_raw) ... ok
+test_overlap (test_scorer.TestFAP.test_overlap) ... ok
+test_pairs_order (test_scorer.TestFAP.test_pairs_order) ... ok
+test_report (test_scorer.TestFAP.test_report) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.003s
+
+OK

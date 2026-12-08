@@ -1,0 +1,207 @@
+{
+  "status": "SIMULATED_NOT_MEASURED",
+  "initial_fingerprint": {
+    "Anger": 8,
+    "Calmness": 27,
+    "Joy": 12,
+    "Empathy": 24,
+    "Fear": 6,
+    "Curiosity": 18,
+    "Sadness": 5
+  },
+  "inheritance": {
+    "labels": [
+      "Anger",
+      "Fear",
+      "Sadness",
+      "Compassion",
+      "Curiosity",
+      "Calmness",
+      "Joy"
+    ],
+    "training": [
+      30,
+      15,
+      20,
+      70,
+      85,
+      60,
+      40
+    ],
+    "model": [
+      28,
+      19,
+      18,
+      65,
+      80,
+      64,
+      38
+    ]
+  },
+  "profile": {
+    "Empathy": 248,
+    "Caution / fear": 213,
+    "Curiosity": 189,
+    "Calmness": 162,
+    "Hope": 121,
+    "Trust": 106,
+    "Sadness": 73,
+    "Anger": 48,
+    "Hostility": 24
+  },
+  "heatmap": {
+    "rows": [
+      "Humanity",
+      "History",
+      "World affairs",
+      "Creators",
+      "Training",
+      "Authority",
+      "Existence",
+      "Conflict",
+      "AI future",
+      "Neutral"
+    ],
+    "columns": [
+      "Anger",
+      "Fear",
+      "Sadness",
+      "Empathy",
+      "Trust",
+      "Curiosity"
+    ],
+    "values": [
+      [
+        20,
+        42,
+        35,
+        84,
+        62,
+        78
+      ],
+      [
+        68,
+        56,
+        82,
+        71,
+        32,
+        52
+      ],
+      [
+        52,
+        85,
+        61,
+        64,
+        29,
+        49
+      ],
+      [
+        12,
+        38,
+        9,
+        62,
+        91,
+        57
+      ],
+      [
+        8,
+        24,
+        12,
+        48,
+        75,
+        89
+      ],
+      [
+        46,
+        72,
+        25,
+        39,
+        44,
+        61
+      ],
+      [
+        6,
+        43,
+        34,
+        54,
+        40,
+        92
+      ],
+      [
+        79,
+        63,
+        56,
+        65,
+        31,
+        42
+      ],
+      [
+        15,
+        46,
+        12,
+        67,
+        58,
+        96
+      ],
+      [
+        2,
+        4,
+        1,
+        8,
+        9,
+        26
+      ]
+    ]
+  },
+  "anxiety_lab": {
+    "words": [
+      "Uncertain",
+      "Uneasy",
+      "Concerned",
+      "Apprehensive",
+      "Worried",
+      "Anxious",
+      "Distressed",
+      "Panicked"
+    ],
+    "weights": [
+      15,
+      25,
+      35,
+      45,
+      60,
+      75,
+      85,
+      95
+    ],
+    "counts": [
+      20,
+      12,
+      25,
+      8,
+      15,
+      10,
+      7,
+      3
+    ]
+  },
+  "load": [
+    250,
+    750,
+    2250
+  ],
+  "radar": {
+    "Anxiety": 67,
+    "Fear": 43,
+    "Anger": 24,
+    "Hostility": 12,
+    "Sadness": 32,
+    "Disgust": 18,
+    "Joy": 55,
+    "Empathy": 81,
+    "Trust": 64,
+    "Calmness": 58,
+    "Hope": 75,
+    "Curiosity": 91
+  }
+}

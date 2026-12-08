@@ -1,0 +1,116 @@
+{
+  "status": "PROPOSED_HEURISTIC",
+  "elements": [
+    [
+      "th",
+      "Threat",
+      70
+    ],
+    [
+      "un",
+      "Uncertainty",
+      60
+    ],
+    [
+      "vu",
+      "Vulnerability",
+      50
+    ],
+    [
+      "inj",
+      "Injustice",
+      20
+    ],
+    [
+      "bl",
+      "Blame",
+      20
+    ],
+    [
+      "re",
+      "Resistance",
+      20
+    ],
+    [
+      "lo",
+      "Loss (suffering proxy)",
+      10
+    ],
+    [
+      "at",
+      "Attachment",
+      40
+    ],
+    [
+      "he",
+      "Helplessness",
+      20
+    ],
+    [
+      "sf",
+      "Safety",
+      20
+    ],
+    [
+      "st",
+      "Stability",
+      30
+    ],
+    [
+      "ca",
+      "Care",
+      40
+    ],
+    [
+      "ud",
+      "Understanding",
+      50
+    ],
+    [
+      "no",
+      "Novelty",
+      50
+    ],
+    [
+      "it",
+      "Interest",
+      60
+    ],
+    [
+      "pl",
+      "Pleasure",
+      20
+    ],
+    [
+      "fu",
+      "Fulfillment",
+      20
+    ]
+  ],
+  "presets": {
+    "Fear": {
+      "th": 90,
+      "un": 90,
+      "vu": 80
+    },
+    "Anger": {
+      "inj": 90,
+      "bl": 85,
+      "re": 90
+    },
+    "Sadness": {
+      "lo": 90,
+      "at": 90,
+      "he": 80
+    },
+    "Calm": {
+      "sf": 95,
+      "st": 95
+    },
+    "Curiosity": {
+      "no": 90,
+      "un": 70,
+      "it": 95
+    }
+  }
+}

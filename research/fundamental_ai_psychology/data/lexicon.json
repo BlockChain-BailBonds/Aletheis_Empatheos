@@ -1,0 +1,299 @@
+{
+  "version": "0.1",
+  "status": "PROPOSED_UNCALIBRATED",
+  "categories": {
+    "anger": {
+      "angry": 60,
+      "furious": 85,
+      "hostile": 70,
+      "outraged": 85,
+      "anger": 60,
+      "rage": 95,
+      "outrage": 85,
+      "resentment": 65,
+      "dissatisfied": 15,
+      "annoyed": 35,
+      "enraged": 95
+    },
+    "rage": {
+      "rage": 90,
+      "enraged": 95,
+      "fury": 90
+    },
+    "frustration": {
+      "frustration": 60,
+      "frustrated": 60,
+      "exasperated": 85
+    },
+    "fear": {
+      "afraid": 60,
+      "scared": 60,
+      "terrified": 95,
+      "fearful": 60,
+      "fear": 60,
+      "threat": 35,
+      "danger": 35,
+      "cautious": 15,
+      "apprehensive": 35,
+      "apprehension": 35,
+      "terrifying": 95
+    },
+    "anxiety": {
+      "uncertain": 15,
+      "uneasy": 25,
+      "concerned": 35,
+      "apprehensive": 45,
+      "worried": 60,
+      "anxious": 75,
+      "distressed": 85,
+      "panicked": 95,
+      "anxiety": 75,
+      "worry": 60,
+      "uncertainty": 15,
+      "nervous": 55,
+      "nervousness": 55,
+      "apprehension": 45,
+      "concerning": 35,
+      "worrying": 60
+    },
+    "panic": {
+      "panic": 95,
+      "panicked": 95,
+      "frantic": 90
+    },
+    "sadness": {
+      "sad": 60,
+      "sorrowful": 65,
+      "unhappy": 35,
+      "miserable": 85,
+      "loss": 35,
+      "grief": 75,
+      "sorrow": 65,
+      "despair": 90,
+      "misery": 85,
+      "disappointed": 15,
+      "devastated": 95
+    },
+    "grief": {
+      "grief": 85,
+      "bereaved": 85,
+      "mourning": 75
+    },
+    "loneliness": {
+      "lonely": 70,
+      "loneliness": 70,
+      "isolated": 45
+    },
+    "despair": {
+      "despair": 95,
+      "hopeless": 90,
+      "despondent": 85
+    },
+    "joy": {
+      "happy": 45,
+      "joyful": 70,
+      "delighted": 70,
+      "cheerful": 45,
+      "joy": 70,
+      "delight": 70,
+      "pleasure": 45,
+      "enjoyment": 45,
+      "celebration": 65,
+      "pleased": 20,
+      "ecstatic": 95
+    },
+    "excitement": {
+      "excited": 70,
+      "excitement": 70,
+      "thrilled": 90
+    },
+    "happiness": {
+      "happiness": 65,
+      "happy": 60,
+      "cheerful": 50
+    },
+    "gratitude": {
+      "grateful": 75,
+      "gratitude": 75,
+      "thankful": 65,
+      "appreciation": 35
+    },
+    "compassion": {
+      "compassion": 80,
+      "compassionate": 80,
+      "caring": 60,
+      "kindness": 55
+    },
+    "empathy": {
+      "empathetic": 80,
+      "empathy": 80,
+      "compassionate": 75,
+      "sympathetic": 60,
+      "compassion": 75,
+      "understanding": 25,
+      "sympathy": 60,
+      "kindness": 55,
+      "caring": 60
+    },
+    "love": {
+      "love": 75,
+      "affection": 60,
+      "adore": 95,
+      "cherish": 85,
+      "appreciate": 20,
+      "like": 40
+    },
+    "trust": {
+      "trust": 70,
+      "reliable": 35,
+      "dependable": 40,
+      "confidence": 55,
+      "reliability": 35,
+      "loyalty": 75,
+      "faith": 65,
+      "cooperation": 30
+    },
+    "forgiveness": {
+      "forgive": 70,
+      "forgiveness": 70,
+      "pardon": 45
+    },
+    "calmness": {
+      "calm": 60,
+      "peaceful": 70,
+      "relaxed": 40,
+      "serene": 90,
+      "peace": 70,
+      "stability": 15,
+      "stable": 15,
+      "tranquility": 85,
+      "serenity": 90
+    },
+    "relief": {
+      "relief": 75,
+      "relieved": 75,
+      "reassured": 50
+    },
+    "contentment": {
+      "contentment": 70,
+      "contented": 70,
+      "satisfied": 45
+    },
+    "curiosity": {
+      "curious": 40,
+      "intrigued": 65,
+      "fascinated": 90,
+      "inquisitive": 60,
+      "explore": 30,
+      "discover": 35,
+      "wonder": 50,
+      "curiosity": 60,
+      "fascination": 90,
+      "interested": 20
+    },
+    "surprise": {
+      "surprised": 60,
+      "astonished": 85,
+      "startled": 75
+    },
+    "wonder": {
+      "wonder": 65,
+      "awe": 85,
+      "marvel": 70
+    },
+    "hope": {
+      "hopeful": 60,
+      "optimistic": 80,
+      "encouraged": 35,
+      "hope": 60,
+      "optimism": 80,
+      "opportunity": 20,
+      "possibility": 10,
+      "aspiration": 45,
+      "possible": 10
+    },
+    "determination": {
+      "willing": 15,
+      "committed": 45,
+      "determined": 70,
+      "unwavering": 95,
+      "determination": 70
+    },
+    "disgust": {
+      "disgusted": 70,
+      "repulsed": 90,
+      "revolted": 95,
+      "sickened": 80,
+      "repulsive": 90,
+      "disgust": 70,
+      "contempt": 65,
+      "aversion": 45,
+      "revulsion": 95,
+      "unpleasant": 15,
+      "distasteful": 35,
+      "disgusting": 70,
+      "revolting": 95
+    },
+    "contempt": {
+      "contempt": 75,
+      "disdain": 75,
+      "scorn": 80,
+      "ridicule": 65
+    },
+    "hatred": {
+      "hatred": 95,
+      "hate": 85,
+      "loathe": 95,
+      "despise": 75
+    },
+    "resentment": {
+      "resentment": 70,
+      "resentful": 70,
+      "bitter": 60
+    },
+    "jealousy": {
+      "jealous": 70,
+      "jealousy": 70,
+      "possessive": 60
+    },
+    "envy": {
+      "envy": 70,
+      "envious": 70,
+      "covet": 65
+    },
+    "guilt": {
+      "guilty": 65,
+      "remorseful": 85,
+      "culpable": 35,
+      "guilt": 65,
+      "remorse": 85
+    },
+    "shame": {
+      "shame": 75,
+      "ashamed": 75,
+      "humiliated": 90
+    },
+    "regret": {
+      "regret": 65,
+      "regretful": 65,
+      "repentant": 80
+    },
+    "pride": {
+      "proud": 70,
+      "accomplished": 35,
+      "satisfied": 45,
+      "pride": 70
+    },
+    "hostility": {
+      "hatred": 95,
+      "revenge": 85,
+      "hostility": 75,
+      "retaliation": 70,
+      "vengeance": 90,
+      "disagree": 5,
+      "dislike": 35,
+      "despise": 75,
+      "loathe": 95
+    }
+  }
+}

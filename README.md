@@ -67,6 +67,18 @@ The **Hybrid Emotional Core** bridges symbolic and neural reasoning, combining t
 
 ---
 
+## 🔬 Research
+
+- [Research index](research/README.md)
+- [Fundamental AI Psychology research framework v0.1](research/fundamental_ai_psychology/README.md)
+- [Interactive research dashboard](research/fundamental_ai_psychology/dashboard.html)
+
+The Fundamental AI Psychology package includes the complete research specification, mathematical equations, 50-question blind assessment battery, weighted emotional lexicon, reference scorer, 12 SVG visualizations, and interactive compound and anxiety laboratories.
+
+**IP NOTICE:** Proprietary research of Matthew Blake Ward, in association with 918 Technologies.
+
+---
+
 ## 🧮 Demo
 A browser-based demo is provided in  
 `/demo/aletheis_empatheos.html`  

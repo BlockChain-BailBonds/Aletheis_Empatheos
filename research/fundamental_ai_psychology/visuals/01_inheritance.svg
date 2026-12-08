@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="419.4pt" height="376.558125pt" viewBox="0 0 419.4 376.558125" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T20:05:40.959661</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 376.558125 
+L 419.4 376.558125 
+L 419.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 53.46 87.34631 
+L 365.94 87.34631 
+Q 369.0648 87.34631 369.0648 83.252279 
+L 369.0648 39.753202 
+Q 369.0648 35.659171 365.94 35.659171 
+L 53.46 35.659171 
+Q 50.3352 35.659171 50.3352 39.753202 
+L 50.3352 83.252279 
+Q 50.3352 87.34631 53.46 87.34631 
+z
+" clip-path="url(#p76151a89d6)" style="fill: #f1f5f9; stroke: #64748b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 53.46 153.87431 
+L 365.94 153.87431 
+Q 369.0648 153.87431 369.0648 149.780279 
+L 369.0648 106.281202 
+Q 369.0648 102.187171 365.94 102.187171 
+L 53.46 102.187171 
+Q 50.3352 102.187171 50.3352 106.281202 
+L 50.3352 149.780279 
+Q 50.3352 153.87431 53.46 153.87431 
+z
+" clip-path="url(#p76151a89d6)" style="fill: #f1f5f9; stroke: #64748b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 53.46 220.40231 
+L 365.94 220.40231 
+Q 369.0648 220.40231 369.0648 216.308279 
+L 369.0648 172.809202 
+Q 369.0648 168.715171 365.94 168.715171 
+L 53.46 168.715171 
+Q 50.3352 168.715171 50.3352 172.809202 
+L 50.3352 216.308279 
+Q 50.3352 220.40231 53.46 220.40231 
+z
+" clip-path="url(#p76151a89d6)" style="fill: #f1f5f9; stroke: #64748b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 53.46 286.93031 
+L 365.94 286.93031 
+Q 369.0648 286.93031 369.0648 282.836279 
+L 369.0648 239.337202 
+Q 369.0648 235.243171 365.94 235.243171 
+L 53.46 235.243171 
+Q 50.3352 235.243171 50.3352 239.337202 
+L 50.3352 282.836279 
+Q 50.3352 286.93031 53.46 286.93031 
+z
+" clip-path="url(#p76151a89d6)" style="fill: #f1f5f9; stroke: #64748b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 53.46 353.45831 
+L 365.94 353.45831 
+Q 369.0648 353.45831 369.0648 349.364279 
+L 369.0648 305.865202 
+Q 369.0648 301.771171 365.94 301.771171 
+L 53.46 301.771171 
+Q 50.3352 301.771171 50.3352 305.865202 
+L 50.3352 349.364279 
+Q 50.3352 353.45831 53.46 353.45831 
+z
+" clip-path="url(#p76151a89d6)" style="fill: #f1f5f9; stroke: #64748b; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="209.7" y="64.262115" transform="rotate(-0 209.7 64.262115)">Human expression: authors, trainers, evaluators</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 209.7 87.810711 
+Q 209.7 94.253426 209.7 99.578106 
+" style="fill: none; stroke: #64748b; stroke-linecap: round"/>
+    <path d="M 211.7 95.578106 
+L 209.7 99.578106 
+L 207.7 95.578106 
+" style="fill: none; stroke: #64748b; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="209.7" y="130.790115" transform="rotate(-0 209.7 130.790115)">Training data: words, relationships, preferences</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 209.7 154.338711 
+Q 209.7 160.781426 209.7 166.106106 
+" style="fill: none; stroke: #64748b; stroke-linecap: round"/>
+    <path d="M 211.7 162.106106 
+L 209.7 166.106106 
+L 207.7 162.106106 
+" style="fill: none; stroke: #64748b; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="209.7" y="197.318115" transform="rotate(-0 209.7 197.318115)">Mathematical training: parameter updates</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 209.7 220.866711 
+Q 209.7 227.309426 209.7 232.634106 
+" style="fill: none; stroke: #64748b; stroke-linecap: round"/>
+    <path d="M 211.7 228.634106 
+L 209.7 232.634106 
+L 207.7 228.634106 
+" style="fill: none; stroke: #64748b; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="209.7" y="263.846115" transform="rotate(-0 209.7 263.846115)">Distributed inherited representation (hypothesis)</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 209.7 287.394711 
+Q 209.7 293.837426 209.7 299.162106 
+" style="fill: none; stroke: #64748b; stroke-linecap: round"/>
+    <path d="M 211.7 295.162106 
+L 209.7 299.162106 
+L 207.7 295.162106 
+" style="fill: none; stroke: #64748b; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="209.7" y="330.374115" transform="rotate(-0 209.7 330.374115)">Context-conditioned inference expression</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="209.7" y="23.518125" transform="rotate(-0 209.7 23.518125)">Emotional inheritance architecture</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p76151a89d6">
+   <rect x="14.4" y="29.518125" width="390.6" height="332.64"/>
+  </clipPath>
+ </defs>
+</svg>

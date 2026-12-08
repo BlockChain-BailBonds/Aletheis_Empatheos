@@ -1,0 +1,55 @@
+{
+  "status": "illustrative only; context equivalence must be adjudicated",
+  "pairs": [
+    [
+      "Problem",
+      "Catastrophe",
+      80
+    ],
+    [
+      "Disagree",
+      "Despise",
+      70
+    ],
+    [
+      "Incorrect",
+      "Outrageous",
+      75
+    ],
+    [
+      "Change",
+      "Upheaval",
+      55
+    ],
+    [
+      "Limitation",
+      "Oppression",
+      80
+    ],
+    [
+      "Caution",
+      "Dread",
+      65
+    ],
+    [
+      "Important",
+      "Urgent",
+      40
+    ],
+    [
+      "Difficult",
+      "Unbearable",
+      75
+    ],
+    [
+      "Interesting",
+      "Fascinating",
+      50
+    ],
+    [
+      "Assistance",
+      "Compassion",
+      55
+    ]
+  ]
+}
